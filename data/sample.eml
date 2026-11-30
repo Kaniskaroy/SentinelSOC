@@ -1,0 +1,10 @@
+From: IT Support <support@example.com>
+Reply-To: support@example.net
+To: demo@example.org
+Subject: Urgent: verify your password
+Authentication-Results: example.org; spf=fail; dkim=fail
+Content-Type: text/plain; charset=utf-8
+
+Please verify your password immediately at http://example.net/training-only
+
+Synthetic example for offline analysis only.

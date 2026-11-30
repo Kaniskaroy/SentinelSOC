@@ -1,0 +1,137 @@
+[
+  {
+    "id": "demo-01",
+    "timestamp": "2026-11-30T10:00:00Z",
+    "host": "WIN-LAB-01",
+    "source_ip": "192.0.2.24",
+    "user": "demo-user",
+    "event_type": "login_failed",
+    "detail": "Simulated Windows authentication failure"
+  },
+  {
+    "id": "demo-02",
+    "timestamp": "2026-11-30T10:01:00Z",
+    "host": "WIN-LAB-01",
+    "source_ip": "192.0.2.24",
+    "user": "demo-user",
+    "event_type": "login_failed",
+    "detail": "Simulated Windows authentication failure"
+  },
+  {
+    "id": "demo-03",
+    "timestamp": "2026-11-30T10:02:00Z",
+    "host": "WIN-LAB-01",
+    "source_ip": "192.0.2.24",
+    "user": "demo-user",
+    "event_type": "login_failed",
+    "detail": "Simulated Windows authentication failure"
+  },
+  {
+    "id": "demo-04",
+    "timestamp": "2026-11-30T10:03:00Z",
+    "host": "WIN-LAB-01",
+    "source_ip": "192.0.2.24",
+    "user": "demo-user",
+    "event_type": "login_failed",
+    "detail": "Simulated Windows authentication failure"
+  },
+  {
+    "id": "demo-05",
+    "timestamp": "2026-11-30T10:04:00Z",
+    "host": "WIN-LAB-01",
+    "source_ip": "192.0.2.24",
+    "user": "demo-user",
+    "event_type": "login_failed",
+    "detail": "Simulated Windows authentication failure"
+  },
+  {
+    "id": "demo-06",
+    "timestamp": "2026-11-30T10:04:00Z",
+    "host": "WIN-LAB-01",
+    "source_ip": "192.0.2.24",
+    "user": "demo-user",
+    "event_type": "login_success",
+    "detail": "Simulated successful logon after repeated failures"
+  },
+  {
+    "id": "demo-07",
+    "timestamp": "2026-11-30T10:08:00Z",
+    "host": "WIN-LAB-01",
+    "source_ip": "192.0.2.24",
+    "user": "demo-user",
+    "event_type": "process_flagged",
+    "detail": "Synthetic endpoint source flagged unexpected script execution"
+  },
+  {
+    "id": "demo-08",
+    "timestamp": "2026-11-30T10:12:00Z",
+    "host": "WIN-LAB-01",
+    "source_ip": "192.0.2.24",
+    "user": "demo-user",
+    "event_type": "malware_detected",
+    "detail": "Synthetic endpoint malware alert; no actual malware present"
+  },
+  {
+    "id": "demo-09",
+    "timestamp": "2026-11-30T10:15:00Z",
+    "host": "LINUX-LAB-01",
+    "source_ip": "198.51.100.12",
+    "user": "demo-service",
+    "event_type": "outbound_blocked",
+    "detail": "Synthetic firewall block"
+  },
+  {
+    "id": "demo-10",
+    "timestamp": "2026-11-30T10:20:00Z",
+    "host": "LINUX-LAB-01",
+    "source_ip": "203.0.113.10",
+    "user": "demo-service",
+    "event_type": "normal",
+    "detail": "Routine synthetic activity"
+  },
+  {
+    "id": "demo-11",
+    "timestamp": "2026-11-30T10:21:00Z",
+    "host": "LINUX-LAB-01",
+    "source_ip": "203.0.113.10",
+    "user": "demo-service",
+    "event_type": "normal",
+    "detail": "Routine synthetic activity"
+  },
+  {
+    "id": "demo-12",
+    "timestamp": "2026-11-30T10:22:00Z",
+    "host": "LINUX-LAB-01",
+    "source_ip": "203.0.113.10",
+    "user": "demo-service",
+    "event_type": "normal",
+    "detail": "Routine synthetic activity"
+  },
+  {
+    "id": "demo-13",
+    "timestamp": "2026-11-30T10:23:00Z",
+    "host": "LINUX-LAB-01",
+    "source_ip": "203.0.113.10",
+    "user": "demo-service",
+    "event_type": "normal",
+    "detail": "Routine synthetic activity"
+  },
+  {
+    "id": "demo-14",
+    "timestamp": "2026-11-30T10:24:00Z",
+    "host": "LINUX-LAB-01",
+    "source_ip": "203.0.113.10",
+    "user": "demo-service",
+    "event_type": "normal",
+    "detail": "Routine synthetic activity"
+  },
+  {
+    "id": "demo-15",
+    "timestamp": "2026-11-30T10:25:00Z",
+    "host": "LINUX-LAB-01",
+    "source_ip": "203.0.113.10",
+    "user": "demo-service",
+    "event_type": "normal",
+    "detail": "Routine synthetic activity"
+  }
+]
